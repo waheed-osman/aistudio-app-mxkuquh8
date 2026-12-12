@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">مغامرة فلفول</string>
+    <string name="story_title">حكاية الأرنب فلفول ومفتاح الغابة السحري</string>
+    <string name="story_subtitle">قصة أطفال مليئة بالمغامرة والتشويق</string>
+    <string name="story_moral">الشجاعة الحقيقية في مساعدة الآخرين</string>
+    <string name="nav_story">القصة</string>
+    <string name="nav_friends">الأصدقاء</string>
+    <string name="nav_medal">الوسام</string>
+    <string name="btn_start_reading">ابدأ القراءة</string>
+    <string name="btn_continue_reading">أكمل القراءة</string>
+    <string name="btn_read_again">اقرأ من جديد</string>
+    <string name="btn_next_chapter">الفصل التالي</string>
+    <string name="btn_prev_chapter">الفصل السابق</string>
+    <string name="btn_complete_chapter">أتممت هذا الفصل</string>
+    <string name="btn_chapter_completed">تمت القراءة</string>
+    <string name="btn_listen">اقرأ لي</string>
+    <string name="btn_stop_listening">إيقاف القراءة</string>
+    <string name="speed_normal">سرعة عادية</string>
+    <string name="speed_slow">سرعة هادئة</string>
+    <string name="mode_day">وضع النهار</string>
+    <string name="mode_night">وضع ما قبل النوم</string>
+    <string name="cd_back">العودة</string>
+    <string name="cd_story_cover">غلاف حكاية الأرنب فلفول</string>
+    <string name="cd_chapter_illustration">رسم توضيحي للفصل</string>
+    <string name="cd_toggle_theme">تبديل وضع القراءة الليلي والنهاري</string>
+    <string name="cd_font_increase">تكبير الخط</string>
+    <string name="cd_font_decrease">تصغير الخط</string>
+    <string name="cd_tts_toggle">تشغيل أو إيقاف القراءة الصوتية</string>
+    <string name="tts_unavailable">القراءة الصوتية باللغة العربية غير متوفرة على هذا الجهاز حاليًا</string>
+</resources>

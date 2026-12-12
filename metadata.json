@@ -1,0 +1,6 @@
+{
+  "name": "مغامرة فلفول",
+  "description": "حكاية الأرنب فلفول ومفتاح الغابة السحري — قصة أطفال تفاعلية مصوّرة ومسموعة تعلمنا أن الشجاعة الحقيقية في مساعدة الآخرين.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
